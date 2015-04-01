@@ -35,6 +35,6 @@ If needed (unsharp images) a seperate fixed png file is made for 16x16 24x24 or 
 
 ###The lighting layer
 
-After the icon design is complete we create a lightning layer which has the boundaries as the icon. We use a 45 deegree gradient from top left to bottom right. The gradient should start at **#ffffff26** and end at a 100% opacity color of your preference. The gradient end should depend on the dominant color of the icon and tone you want to give to it. The color should correspond with [Google Material Design Guidelines](http://www.google.com/design/spec/style/icons.html#icons-product-icons) colors. If an icon is neutrally colored by itself always use **#177ed500** as a gradient finish
+After the icon design is complete we create a lightning layer which has the boundaries as the icon. We use a 45 deegree gradient from top left to bottom right. The gradient should start at **#ffffff26** and end at a 100% opacity color of your preference. The gradient end should depend on the dominant color of the icon and the tone you want to give to it. The color should correspond with [Google Material Design Guidelines](http://www.google.com/design/spec/style/icons.html#icons-product-icons) colors. If an icon is neutrally colored by itself always use **#177ed500** as a gradient finish
 
 ***
