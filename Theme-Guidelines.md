@@ -13,7 +13,7 @@ We don't use shadows expect for:
 
 We try to stick to gmd colors
 
-There is no need to try & reinvent a good flat icon
+There is no need to try & reinvent a good flat icon :)
 
 ###Actual files
 
