@@ -17,6 +17,7 @@ We try to stick to gmd colors
 There is no need to try & reinvent a good flat icon :)
 
 Some examples:
+
 ![users icon](http://i16.photobucket.com/albums/b33/deinze/shades1_zpsvapjvdan.png~original)
 ![calculator icon](http://i16.photobucket.com/albums/b33/deinze/shades2_zpscsfnjy7n.png~original)
 
