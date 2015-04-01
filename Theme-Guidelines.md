@@ -1,7 +1,9 @@
 These are some simple guidelines we use in order to have a cohesive icon pack. 
 To put it simple we use [Google Material Design Guidelines](http://www.google.com/design/spec/style/icons.html#icons-product-icons) with some alterations.
 
-Free shapes: we don't stick to uniform shapes! 
+Free shapes: 
+***
+we don't stick to uniform shapes! 
 Corners are however rounded as subscribed.
 
 We keep our icons simple & flat
@@ -19,3 +21,4 @@ There is no need to try & reinvent a good flat icon :)
 
 Scalable icons are made on a 48px grid & have a gap of 2 pixels between the icon & the end of the grid.
 If needed (unsharp images) a seperate fixed png file is made for 16x16 24x24 or 32x32
+***
