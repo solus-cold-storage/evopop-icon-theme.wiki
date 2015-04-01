@@ -9,8 +9,9 @@ We keep our icons simple & flat
 
 We don't use shadows expect for:
 - The tinded & shaded edges (1px height 20% opacity black & white)
-- The lightning layer at a 45° angle
 - hovering layer shade (20% opacity black)
+- The lightning layer at a 45° angle
+
 
 We try to stick to gmd colors
 
@@ -31,3 +32,7 @@ We use 4 main shapes for the icons and every other form falls under one of these
 
 If needed (unsharp images) a seperate fixed png file is made for 16x16 24x24 or 32x32
 ***
+
+###The lighting layer
+
+After the icon design is complete we create a lightning layer which has the boundaries as the icon. We use a 45 deegree gradient from top left to bottom right. The gradient should start at *#ffffff26* and end at a 100% opacity color of your preference. The gradient end should depend on the dominant color of the icon and tone you want to give to it. The color should correspond with [Google Material Design Guidelines](http://www.google.com/design/spec/style/icons.html#icons-product-icons) colors. If an icon is neutrally colored by itself always use *#177ed500* as a gradient finish
