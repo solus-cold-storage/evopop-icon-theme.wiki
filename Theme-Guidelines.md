@@ -8,7 +8,7 @@ Corners are however rounded as subscribed (3px radius).
 We keep our icons simple & flat
 
 We don't use shadows expect for:
-- The tinded & shaded edges (1px height)
+- The tinded & shaded edges (1px height 20% opacity black & white)
 - The lightning layer at a 45° angle
 - hovering layers
 
