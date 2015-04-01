@@ -31,7 +31,7 @@ We use 4 main shapes for the icons and every other form falls under one of these
 - Rectangles: 44x32 for landscape direction & 32x44 for portrait
 
 If needed (unsharp images) a seperate fixed png file is made for 16x16 24x24 or 32x32
-***
+
 
 ###The lighting layer
 
