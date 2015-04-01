@@ -1,4 +1,6 @@
-These are some simple guidelines we use in order to have a cohesive icon pack. To put it simple we use google material design with some alterations.
+These are some simple guidelines we use in order to have a cohesive icon pack. 
+To put it simple we use google material design with some alterations.
+[Google Material Design Guidelines](http://www.google.com/design/spec/style/icons.html#icons-product-icons)
 
 Free shapes: we don't stick to uniform shapes! 
 Corners are however rounded as subscribed.
