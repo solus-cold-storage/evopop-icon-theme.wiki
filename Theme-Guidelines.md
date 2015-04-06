@@ -28,8 +28,7 @@ Scalable icons are made on 48px grid.
 We use 4 main shapes for the icons and every other form falls under one of these 4 categories:
 - Circle: uses a 44x44
 - Square: uses a 40x40 area
-- Rectangles: + 44x36 for landscape direction 
-              + 32x44 for portrait direction
+- Rectangles: 44x36 landscape direction and 32x44 for portrait direction
 
 If needed (unsharp images) a seperate fixed png file is made for 16x16 24x24 or 32x32
 
