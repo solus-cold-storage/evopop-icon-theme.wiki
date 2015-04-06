@@ -30,7 +30,8 @@ We use 4 main shapes for the icons and every other form falls under one of these
 - Square: uses a 40x40 area
 - Rectangles: 44x36 landscape direction and 32x44 for portrait direction
 
-In some cases the 48x48 original design may not be as sharp when scaled to smaller icon sizes. To avoid this issue, we generate clones of the icon is 16x16, 24x24 and 32x32 preserving values that would scale below 1px. *(e.g.: A 48x48 icon with 1px shadows when scaled down to 16x16 size the shadows thickness will be 0.33px which isn't a displayable quantity and as a result the icon will be blurry)*
+In some cases the 48x48 original design may not be as sharp when scaled to smaller icon sizes. To avoid this issue, we generate clones of the icon is 16x16, 24x24 and 32x32 preserving values that would scale below 1px. 
+*(e.g.: A 48x48 icon with 1px shadows when scaled down to 16x16 size the shadows thickness will be 0.33px which isn't a displayable quantity and as a result the icon will be blurry)*
 
 
 ###The lighting layer
